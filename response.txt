@@ -1,0 +1,7 @@
+[
+    {
+        "title": "Reliance secures US licence to import Venezuelan oil, boosting refining margins",
+        "description": "Reliance Industries has secured a US general license to import Venezuelan crude oil directly. This allows India's largest private refiner to resume buying discounted heavy feedstock. The Jamnagar refinery is well-equipped to process this type of crude. This m\u2026",
+        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-secures-us-licence-to-import-venezuelan-oil-boosting-refining-margins/articleshow/128320090.cms"
+    }
+]
